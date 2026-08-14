@@ -1,7 +1,7 @@
 'use strict';
 /* level.js — constantes, diseño del nivel y acceso a tiles */
 (() => {
-  const TILE = 32, ROWS = 12, COLS = 155, W = 480, H = 270, GROUND_ROW = 9;
+  const TILE = 32, ROWS = 12, COLS = 155, W = 480, H = 270, GROUND_ROW = 8;
   window.TILE = TILE;
   window.ROWS = ROWS;
   window.COLS = COLS;
